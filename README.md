@@ -1,6 +1,6 @@
 # Artefatos Livres
 
-[![Artefatos Livres: suas páginas por link, sem depender do Claude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/)
+[![Artefatos Livres: suas páginas por link, sem depender do Claude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -92,4 +92,4 @@ node tests/instalavel.mjs "<link com chave>"      # Chromium diz se a página pr
 `artefatos.py` (CLI + servidor) · `nucleo/livre.js` (dados, comentários, IA, app) · `nucleo/sw.js` (offline) ·
 `modelos/` (tarefas, inscrições, em branco) · `CONTRATO.md` (para qualquer IA) · `guia/` (página do projeto).
 
-Licença MIT. Feito pela comunidade [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/).
+Licença MIT. Feito pela comunidade [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/index.html).
