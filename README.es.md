@@ -1,6 +1,6 @@
 # Artefatos Livres
 
-[![Artefatos Livres: tus páginas por enlace, sin depender de Claude](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/es/)
+[![Artefatos Livres: tus páginas por enlace, sin depender de Claude](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,10 +14,10 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 
 ## Cómo empezar: pega esto en tu IA (Claude Code, Codex, Gemini CLI…)
 
-> Lee el repositorio https://github.com/linnoff88-dev/artefatos-livres (el README y el CONTRATO.md). Después pregúntame qué páginas, listas u hojas de cálculo usa hoy mi equipo por enlace (incluidos los artifacts de Claude) y dime, en lenguaje sencillo: cuáles podrían convertirse en una página de Artefatos Livres, dónde ejecutarlo (en mi computador, en una VPS o solo como página estática) y qué perdería en comparación con Claude. No instales ni cambies nada antes de mi sí. Con mi sí: descarga el kit, ejecuta las pruebas, crea la primera página a partir del modelo que tenga más sentido, publícala, levanta el servidor y mándame el enlace para que lo abra.
+> Lee el repositorio https://github.com/linnoff88-dev/arckhe-artefatos-livres (el README y el CONTRATO.md). Después pregúntame qué páginas, listas u hojas de cálculo usa hoy mi equipo por enlace (incluidos los artifacts de Claude) y dime, en lenguaje sencillo: cuáles podrían convertirse en una página de Artefatos Livres, dónde ejecutarlo (en mi computador, en una VPS o solo como página estática) y qué perdería en comparación con Claude. No instales ni cambies nada antes de mi sí. Con mi sí: descarga el kit, ejecuta las pruebas, crea la primera página a partir del modelo que tenga más sentido, publícala, levanta el servidor y mándame el enlace para que lo abra.
 
 **¿Usarlo sin instalar?** No hay versión en línea: la idea es que la página se quede contigo. Lo más cercano es publicar solo la página (sin datos compartidos) en un alojamiento estático gratuito.
-**¿Dónde descargarlo?** No hay instalador: [ZIP del kit](https://github.com/linnoff88-dev/artefatos-livres/archive/refs/heads/main.zip) o `git clone`.
+**¿Dónde descargarlo?** No hay instalador: [ZIP del kit](https://github.com/linnoff88-dev/arckhe-artefatos-livres/archive/refs/heads/main.zip) o `git clone`.
 
 ---
 

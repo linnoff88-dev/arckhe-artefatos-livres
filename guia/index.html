@@ -1,41 +1,42 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Artefatos Livres: suas páginas por link, sem depender do Claude</title>
 <meta content="Kit grátis e aberto: página por link, versões no mesmo link, instalar como app, dados e comentários da equipe num servidor seu, com qualquer IA." name="description"/>
 <meta content="Artefatos Livres: a página da sua equipe num link seu" property="og:title"/>
 <meta content="O que os Artifacts do Claude fazem, num servidor seu e com qualquer IA. Grátis." property="og:description"/>
-<meta content="https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/assets/banner.jpg" property="og:image"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-artefatos-livres/../capa/capa.png" property="og:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -57,7 +58,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -71,7 +72,7 @@
   .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
   .oficial{display:inline-flex;align-items:center;gap:12px;margin-top:18px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);color:var(--txt);font-size:.92rem;max-width:100%}
   .oficial img{width:40px;height:40px;border-radius:8px;background:#fff;flex:none}
-  .oficial small{display:block;color:var(--mut,#9a9aa6);font-size:.8rem}
+  .oficial small{display:block;color:var(--mut,#9a97a8);font-size:.8rem}
   .quem-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin:0 0 14px;display:block;border:1px solid var(--line)}
   .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
   .hero figure img{width:100%;height:auto;display:block}
@@ -96,7 +97,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -130,10 +131,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -160,7 +161,7 @@
   .rel h4{font-family:Sora;font-size:.95rem;margin:.9em 0 .3em}
   .rel h4:first-child{margin-top:0}
   .rel p{margin:.2em 0;color:var(--mut)}
-  .rel .sim{display:inline-block;font:700 .7rem Sora;letter-spacing:.1em;color:#1a1206;background:var(--fill);border-radius:6px;padding:.1em .5em;margin-left:.4em;vertical-align:middle}
+  .rel .sim{display:inline-block;font:700 .7rem Sora;letter-spacing:.1em;color:#0a0a14;background:var(--fill);border-radius:6px;padding:.1em .5em;margin-left:.4em;vertical-align:middle}
 </style>
 <style>
   .kits{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
@@ -173,10 +174,11 @@
 <style>
   .pedido{position:relative;background:var(--card);border:1px solid var(--amb);border-radius:12px;padding:16px 18px 16px;margin-top:10px}
   .pedido p{margin:0;color:var(--txt);font-size:.95rem;padding-right:84px;overflow-wrap:anywhere}
-  .copiar{position:absolute;top:10px;right:10px;background:var(--fill);color:#1a1206;border:0;border-radius:8px;padding:.35em .8em;font:600 .82rem Sora;cursor:pointer}
+  .copiar{position:absolute;top:10px;right:10px;background:var(--fill);color:#0a0a14;border:0;border-radius:8px;padding:.35em .8em;font:600 .82rem Sora;cursor:pointer}
   @media(max-width:520px){.pedido p{padding-right:0;padding-top:30px}}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/es/" hreflang="es" rel="alternate"/></head>
+<link href="https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
 <body>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">🔓</span> Artefatos Livres</a>
@@ -196,7 +198,7 @@
 <a class="sec" href="#prova">A prova</a>
 <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 <button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/artefatos-livres" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-artefatos-livres" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -210,7 +212,7 @@
 <a class="btn" href="#explicado">O que você ganha</a>
 <a class="btn ghost" href="#comecar">Como começar</a>
 </div></div>
-<figure class="f2"><img alt="Artefatos Livres: página por link, versões e app, sem depender do Claude" src="assets/banner.jpg"/></figure>
+<figure class="f2"><img alt="Artefatos Livres: página por link, versões e app, sem depender do Claude" src="../capa/capa.png"/></figure>
 </div>
 </header>
 <main>
@@ -267,7 +269,7 @@
 <section id="como"><div class="wrap">
 <span class="chip">Como funciona</span>
 <h2>Seis peças, <span class="amb">sem jargão</span></h2>
-<figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line)"><img alt="As seis peças do Artefatos Livres" src="assets/banner-grade.jpg" style="width:100%;display:block"/></figure>
+<figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line)"><img alt="As seis peças do Artefatos Livres" src="assets/../capa/capa.png" style="width:100%;display:block"/></figure>
 <div class="grid g3">
 <div class="card"><h3>🔑 Link com chave</h3><p>Como a chave de uma sala: quem tem o link entra, quem não tem recebe "página privada". Quer tirar alguém? Peça à sua IA para trocar a chave e mande o link novo.</p></div>
 <div class="card"><h3>📚 Versão nova, mesmo link</h3><p>Como um caderno com páginas numeradas: o link mostra sempre a última, e cada versão anterior continua guardada no seu número.</p></div>
@@ -287,13 +289,13 @@
 <h2>Você não instala nada <span class="amb">à mão</span></h2>
 <div class="step"><div class="b">1</div><div><h3>Abra um agente de IA no seu computador</h3><p>Agente é a IA que, além de conversar, mexe em arquivos e instala programas no seu computador, sempre pedindo licença. Os mais usados: o <a href="https://claude.com/product/claude-code" rel="noopener" target="_blank">Claude Code</a> (da Anthropic) e o <a href="https://developers.openai.com/codex" rel="noopener" target="_blank">Codex</a> (da OpenAI). Se a ideia é não depender do Claude, use o Codex ou outro: o pedido abaixo funciona igual. Abra o agente numa pasta vazia, criada para isso.</p></div></div>
 <div class="step"><div class="b">2</div><div><h3>Cole o pedido</h3><p>A IA lê o kit, olha o que você faz hoje e explica em linguagem simples o que vale a pena trazer.</p>
-<div class="pedido"><button class="copiar" type="button">Copiar</button><p id="pedido">Leia o repositório https://github.com/linnoff88-dev/artefatos-livres (o README e o CONTRATO.md). Depois me pergunte quais páginas, listas ou planilhas a minha equipe usa hoje por link (inclusive artifacts do Claude) e me diga, em linguagem simples: quais dariam para virar uma página do Artefatos Livres, onde rodar (no meu computador, num servidor alugado na internet ou só como página estática) e o que eu perderia em relação ao Claude. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit, rode os testes, crie a primeira página a partir do modelo que fizer mais sentido, publique, suba o servidor e me mande o link para eu abrir.</p></div></div></div>
+<div class="pedido"><button class="copiar" type="button">Copiar</button><p id="pedido">Leia o repositório https://github.com/linnoff88-dev/arckhe-artefatos-livres (o README e o CONTRATO.md). Depois me pergunte quais páginas, listas ou planilhas a minha equipe usa hoje por link (inclusive artifacts do Claude) e me diga, em linguagem simples: quais dariam para virar uma página do Artefatos Livres, onde rodar (no meu computador, num servidor alugado na internet ou só como página estática) e o que eu perderia em relação ao Claude. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit, rode os testes, crie a primeira página a partir do modelo que fizer mais sentido, publique, suba o servidor e me mande o link para eu abrir.</p></div></div></div>
 <div class="step"><div class="b">3</div><div><h3>Diga sim ao que fizer sentido</h3><p>Abra o link que ela mandar, ponha seu nome, mande para alguém da equipe e veja os dois mexendo na mesma lista.</p></div></div>
 <div class="grid g2" style="margin-top:10px">
 <div class="card"><h3>🌐 Quer só usar, sem instalar?</h3><p>Não existe versão online nossa: a ideia é justamente a página ficar com você. O mais perto disso é publicar só a página (sem os dados compartilhados) numa hospedagem grátis como o GitHub Pages; aí cada pessoa guarda os próprios dados no navegador.</p></div>
-<div class="card"><h3>⬇️ Onde baixar?</h3><p>Não há instalador: é uma pasta com um programa em Python. Baixe o <a href="https://github.com/linnoff88-dev/artefatos-livres/archive/refs/heads/main.zip">ZIP do kit</a> ou veja o <a href="https://github.com/linnoff88-dev/artefatos-livres" rel="noopener" target="_blank">repositório</a>.</p></div>
+<div class="card"><h3>⬇️ Onde baixar?</h3><p>Não há instalador: é uma pasta com um programa em Python. Baixe o <a href="https://github.com/linnoff88-dev/arckhe-artefatos-livres/archive/refs/heads/main.zip">ZIP do kit</a> ou veja o <a href="https://github.com/linnoff88-dev/arckhe-artefatos-livres" rel="noopener" target="_blank">repositório</a>.</p></div>
 </div>
-<div class="card" style="margin-top:16px"><h3>🧑‍💻 É técnico?</h3><p>Comandos, como pôr num servidor alugado com endereço seguro (https), segurança e testes estão no README.</p><p><a class="btn" href="https://github.com/linnoff88-dev/artefatos-livres#instalação-técnica" rel="noopener" target="_blank">Ver a parte técnica</a></p></div>
+<div class="card" style="margin-top:16px"><h3>🧑‍💻 É técnico?</h3><p>Comandos, como pôr num servidor alugado com endereço seguro (https), segurança e testes estão no README.</p><p><a class="btn" href="https://github.com/linnoff88-dev/arckhe-artefatos-livres#instalação-técnica" rel="noopener" target="_blank">Ver a parte técnica</a></p></div>
 </div></section>
 <section id="base"><div class="wrap">
 <span class="chip">De onde vem</span>
@@ -335,7 +337,7 @@
 </main>
 <footer><div class="wrap">
 <span class="pill">Python 3</span><span class="pill">SQLite</span><span class="pill">PWA</span><span class="pill">qualquer IA</span><span class="pill">MIT</span>
-<p><a href="https://github.com/linnoff88-dev/artefatos-livres" rel="noopener" target="_blank">github.com/linnoff88-dev/artefatos-livres</a> · <a href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a></p>
+<p><a href="https://github.com/linnoff88-dev/arckhe-artefatos-livres" rel="noopener" target="_blank">github.com/linnoff88-dev/arckhe-artefatos-livres</a> · <a href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a></p>
 </div></footer>
 <script>
 (function(){var b=document.body,t=document.getElementById('themeToggle');

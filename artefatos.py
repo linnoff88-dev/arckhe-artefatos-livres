@@ -114,7 +114,7 @@ def _manifest(nome: str, conf: dict) -> dict:
     return {
         "name": conf["titulo"], "short_name": conf["titulo"][:24],
         "start_url": "./", "scope": "./", "display": "standalone",
-        "background_color": "#0c0c10", "theme_color": conf.get("cor", "#FACC15"),
+        "background_color": "#0a0a14", "theme_color": conf.get("cor", "#FACC15"),
         "icons": [{"src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}],
     }
 
@@ -123,7 +123,7 @@ def _icone(conf: dict) -> str:
     letra = html.escape((conf["titulo"].strip() or "A")[0].upper())
     cor = conf.get("cor", "#FACC15")
     return ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'>"
-            f"<rect width='512' height='512' rx='96' fill='#0c0c10'/>"
+            f"<rect width='512' height='512' rx='96' fill='#0a0a14'/>"
             f"<text x='256' y='340' font-size='280' text-anchor='middle' font-family='sans-serif' "
             f"font-weight='700' fill='{cor}'>{letra}</text></svg>")
 
@@ -356,7 +356,7 @@ class App:
 
 def fazer_handler(app: App):
     class H(BaseHTTPRequestHandler):
-        server_version = f"artefatos-livres/{VERSAO}"
+        server_version = f"arckhe-artefatos-livres/{VERSAO}"
 
         def log_message(self, fmt, *args):  # silencioso; LIVRE_LOG=1 liga
             if os.environ.get("LIVRE_LOG"):
@@ -456,7 +456,7 @@ def fazer_handler(app: App):
                 if not conf.get("privada") and (app.area.site / p.parent.name / "index.html").exists():
                     itens.append(f'<li><a href="/{p.parent.name}/">{html.escape(conf["titulo"])}</a></li>')
             corpo = ("<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width'>"
-                     "<title>Páginas</title><body style='font:16px system-ui;background:#0c0c10;color:#eee;"
+                     "<title>Páginas</title><body style='font:16px system-ui;background:#0a0a14;color:#eee;"
                      "padding:24px'><h1 style='color:#FACC15'>Páginas públicas</h1><ul>"
                      + ("".join(itens) or "<li>nenhuma página pública (as privadas só abrem pelo link com chave)</li>")
                      + "</ul></body>").encode()

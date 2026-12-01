@@ -1,6 +1,6 @@
 # Artefatos Livres
 
-[![Artefatos Livres: suas páginas por link, sem depender do Claude](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/)
+[![Artefatos Livres: suas páginas por link, sem depender do Claude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,10 +14,10 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 ## Como começar: cole isto na sua IA (Claude Code, Codex, Gemini CLI…)
 
-> Leia o repositório https://github.com/linnoff88-dev/artefatos-livres (o README e o CONTRATO.md). Depois me pergunte quais páginas, listas ou planilhas a minha equipe usa hoje por link (inclusive artifacts do Claude) e me diga, em linguagem simples: quais dariam para virar uma página do Artefatos Livres, onde rodar (no meu computador, numa VPS ou só como página estática) e o que eu perderia em relação ao Claude. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit, rode os testes, crie a primeira página a partir do modelo que fizer mais sentido, publique, suba o servidor e me mande o link para eu abrir.
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-artefatos-livres (o README e o CONTRATO.md). Depois me pergunte quais páginas, listas ou planilhas a minha equipe usa hoje por link (inclusive artifacts do Claude) e me diga, em linguagem simples: quais dariam para virar uma página do Artefatos Livres, onde rodar (no meu computador, numa VPS ou só como página estática) e o que eu perderia em relação ao Claude. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit, rode os testes, crie a primeira página a partir do modelo que fizer mais sentido, publique, suba o servidor e me mande o link para eu abrir.
 
 **Usar sem instalar?** Não há versão online: a ideia é a página ficar com você. O mais perto é publicar só a página (sem dados compartilhados) numa hospedagem estática grátis.
-**Onde baixar?** Não há instalador: [ZIP do kit](https://github.com/linnoff88-dev/artefatos-livres/archive/refs/heads/main.zip) ou `git clone`.
+**Onde baixar?** Não há instalador: [ZIP do kit](https://github.com/linnoff88-dev/arckhe-artefatos-livres/archive/refs/heads/main.zip) ou `git clone`.
 
 ---
 
@@ -92,4 +92,4 @@ node tests/instalavel.mjs "<link com chave>"      # Chromium diz se a página pr
 `artefatos.py` (CLI + servidor) · `nucleo/livre.js` (dados, comentários, IA, app) · `nucleo/sw.js` (offline) ·
 `modelos/` (tarefas, inscrições, em branco) · `CONTRATO.md` (para qualquer IA) · `guia/` (página do projeto).
 
-Licença MIT. Feito pela comunidade [ARCKHÉ AI](https://ARCKHÉ AI).
+Licença MIT. Feito pela comunidade [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-artefatos-livres).

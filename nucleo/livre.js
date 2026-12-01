@@ -101,14 +101,14 @@
   function painel() {
     if (document.body.hasAttribute("data-sem-comentarios")) return;
     const css = document.createElement("style");
-    css.textContent = `.livre-bt{position:fixed;right:16px;bottom:16px;z-index:9999;background:#FACC15;color:#0c0c10;border:0;
+    css.textContent = `.livre-bt{position:fixed;right:16px;bottom:16px;z-index:9999;background:#6C67BD;color:#0a0a14;border:0;
       border-radius:999px;padding:10px 16px;font:600 14px system-ui;cursor:pointer;box-shadow:0 4px 16px #0006}
       .livre-pn{position:fixed;right:16px;bottom:64px;z-index:9999;width:min(360px,calc(100vw - 32px));max-height:60vh;
       overflow:auto;background:#16161c;color:#eee;border:1px solid #333;border-radius:12px;padding:12px;font:14px system-ui;display:none}
-      .livre-pn textarea,.livre-pn input{width:100%;box-sizing:border-box;background:#0c0c10;color:#eee;border:1px solid #444;
+      .livre-pn textarea,.livre-pn input{width:100%;box-sizing:border-box;background:#0a0a14;color:#eee;border:1px solid #444;
       border-radius:8px;padding:8px;margin:4px 0;font:14px system-ui}.livre-pn .c{border-top:1px solid #2a2a30;padding:6px 0}
-      .livre-pn .c.ok{opacity:.5}.livre-pn small{color:#aaa}.livre-pn button{background:#FACC15;border:0;border-radius:8px;padding:6px 10px;cursor:pointer}
-      .livre-aviso{position:fixed;left:16px;bottom:16px;z-index:9999;background:#3b2f05;color:#FACC15;padding:6px 10px;border-radius:8px;font:12px system-ui}`;
+      .livre-pn .c.ok{opacity:.5}.livre-pn small{color:#aaa}.livre-pn button{background:#6C67BD;border:0;border-radius:8px;padding:6px 10px;cursor:pointer}
+      .livre-aviso{position:fixed;left:16px;bottom:16px;z-index:9999;background:#3b2f05;color:#6C67BD;padding:6px 10px;border-radius:8px;font:12px system-ui}`;
     document.head.appendChild(css);
     const bt = document.createElement("button"); bt.className = "livre-bt"; bt.textContent = "💬 Comentários";
     const pn = document.createElement("div"); pn.className = "livre-pn";

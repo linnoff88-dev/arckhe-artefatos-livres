@@ -1,6 +1,6 @@
 # Artefatos Livres
 
-[![Artefatos Livres: your pages by link, without depending on Claude](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/en/)
+[![Artefatos Livres: your pages by link, without depending on Claude](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,10 +14,10 @@ Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-ar
 
 ## How to start: paste this into your AI (Claude Code, Codex, Gemini CLI…)
 
-> Read the repository https://github.com/linnoff88-dev/artefatos-livres (the README and CONTRATO.md). Then ask me which pages, lists, or spreadsheets my team uses today by link (including Claude artifacts) and tell me, in plain language: which ones could become an Artefatos Livres page, where to run it (on my computer, on a VPS, or just as a static page), and what I would lose compared to Claude. Don't install or change anything before my yes. With my yes: download the kit, run the tests, create the first page from the template that makes the most sense, publish it, start the server, and send me the link so I can open it.
+> Read the repository https://github.com/linnoff88-dev/arckhe-artefatos-livres (the README and CONTRATO.md). Then ask me which pages, lists, or spreadsheets my team uses today by link (including Claude artifacts) and tell me, in plain language: which ones could become an Artefatos Livres page, where to run it (on my computer, on a VPS, or just as a static page), and what I would lose compared to Claude. Don't install or change anything before my yes. With my yes: download the kit, run the tests, create the first page from the template that makes the most sense, publish it, start the server, and send me the link so I can open it.
 
 **Use without installing?** There is no online version: the idea is for the page to stay with you. The closest option is publishing just the page (without shared data) on free static hosting.
-**Where to download?** There is no installer: [kit ZIP](https://github.com/linnoff88-dev/artefatos-livres/archive/refs/heads/main.zip) or `git clone`.
+**Where to download?** There is no installer: [kit ZIP](https://github.com/linnoff88-dev/arckhe-artefatos-livres/archive/refs/heads/main.zip) or `git clone`.
 
 ---
 
