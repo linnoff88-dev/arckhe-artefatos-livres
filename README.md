@@ -92,4 +92,4 @@ node tests/instalavel.mjs "<link com chave>"      # Chromium diz se a página pr
 `artefatos.py` (CLI + servidor) · `nucleo/livre.js` (dados, comentários, IA, app) · `nucleo/sw.js` (offline) ·
 `modelos/` (tarefas, inscrições, em branco) · `CONTRATO.md` (para qualquer IA) · `guia/` (página do projeto).
 
-Licença MIT. Feito pela comunidade [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-artefatos-livres).
+Licença MIT. Feito pela comunidade [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/).
