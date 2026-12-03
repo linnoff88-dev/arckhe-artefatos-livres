@@ -91,4 +91,4 @@ node tests/navegador.mjs "<link com chave>" .   # Chromium real: duas pessoas na
 `artefatos.py` (CLI + server) · `nucleo/livre.js` (data, comments, AI, app) · `nucleo/sw.js` (offline) ·
 `modelos/` (tasks, sign-ups, blank) · `CONTRATO.md` (for any AI) · `guia/` (project page).
 
-MIT License. Made by the [ARCKHÉ AI](https://ARCKHÉ AI) community.
+MIT License. Made by the [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) community.
