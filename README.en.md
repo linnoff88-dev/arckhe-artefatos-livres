@@ -1,6 +1,6 @@
 # Artefatos Livres
 
-[![Artefatos Livres: your pages by link, without depending on Claude](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/en/)
+[![Artefatos Livres: your pages by link, without depending on Claude](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

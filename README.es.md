@@ -1,6 +1,6 @@
 # Artefatos Livres
 
-[![Artefatos Livres: tus páginas por enlace, sin depender de Claude](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/es/)
+[![Artefatos Livres: tus páginas por enlace, sin depender de Claude](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/)](https://linnoff88-dev.github.io/arckhe-artefatos-livres/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
